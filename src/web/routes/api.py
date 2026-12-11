@@ -91,6 +91,8 @@ def capabilities():
             {'id': 'group_info', 'path': '/api/chat/<chat_id>/group-info', 'methods': ['GET']},
             {'id': 'group_report', 'path': '/api/group/report', 'methods': ['GET', 'POST'],
              'notes': 'Deterministic daily/weekly group stats; no AI summary'},
+            {'id': 'group_leaderboard', 'path': '/api/group/leaderboard', 'methods': ['GET', 'POST'],
+             'notes': 'Group message/char rankings, awards, weekday/hour charts'},
             {'id': 'group_member_stats', 'path': '/api/group/<chat_id>/member-stats',
              'methods': ['GET']},
             {'id': 'events', 'path': '/api/events/timeline', 'methods': ['GET', 'POST']},
